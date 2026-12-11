@@ -7,7 +7,7 @@ on:
     - cron: "11 5 * * *" # 北京时间 13:11, 兜底
     - cron: "37 9 * * *" # 北京时间 17:37, 兜底
     - cron: "41 15 * * *" # 北京时间 23:41, 当日最后兜底
-workflow_dispatch:
+  workflow_dispatch:
 
 permissions:
   contents: read
